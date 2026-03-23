@@ -1,0 +1,212 @@
+[
+  {
+    "id": 1,
+    "name": "Nail Palace",
+    "category": "nails",
+    "location": "Westlands, Nairobi",
+    "price": "$$",
+    "desc": "Trendy nail art for campus babes. Acrylics, gels, quick designs.",
+    "image": "https://images.unsplash.com/photo-1577802548612-6a3e1b2f3e72?w=400&fit=crop",
+    "whatsapp": "+254712345678"
+  },
+  {
+    "id": 2,
+    "name": "Bikini Bazaar",
+    "category": "bikinis",
+    "location": "UoN Hostels",
+    "price": "$",
+    "desc": "Affordable bikinis & swimwear for pool parties.",
+    "image": "https://images.unsplash.com/photo-1519741497674-611481863552?w=400&fit=crop",
+    "whatsapp": "+254798765432"
+  },
+  {
+    "id": 3,
+    "name": "Jewel Box",
+    "category": "jewellery",
+    "location": "CBD",
+    "price": "$",
+    "desc": "Chunky chains, hoops & earrings under 1000 KSh.",
+    "image": "https://images.unsplash.com/photo-1535632066927-ef9c4e880a66?w=400&fit=crop",
+    "whatsapp": "+254723456789"
+  },
+  {
+    "id": 4,
+    "name": "Tote Queen",
+    "category": "totebags",
+    "location": "Kilimani",
+    "price": "$$",
+    "desc": "Stylish totes for campus carry-all.",
+    "image": "https://images.unsplash.com/photo-1553596345-8df9a5d5c463?w=400&fit=crop",
+    "whatsapp": "+254734567890"
+  },
+  {
+    "id": 5,
+    "name": "Handbag Haven",
+    "category": "handbags",
+    "location": "Nairobi West",
+    "price": "$$",
+    "desc": "Mini bags & crossbodies for nights out.",
+    "image": "https://images.unsplash.com/photo-1552346155-4ce5e8f3b633?w=400&fit=crop",
+    "whatsapp": "+254745678901"
+  },
+  {
+    "id": 6,
+    "name": "Glow Nails",
+    "category": "nails",
+    "location": "Rongai",
+    "price": "$",
+    "desc": "Budget nail fixes near JKUAT.",
+    "image": "https://images.unsplash.com/photo-1609186565804-84b475a9b582?w=400&fit=crop",
+    "whatsapp": "+254756789012"
+  },
+  {
+    "id": 7,
+    "name": "Beach Bliss Bikinis",
+    "category": "bikinis",
+    "location": "Syokimau",
+    "price": "$$",
+    "desc": "Quality bikinis for Naivasha trips.",
+    "image": "https://images.unsplash.com/photo-1524592096548-7dc803e10e1c?w=400&fit=crop",
+    "whatsapp": "+254767890123"
+  },
+  {
+    "id": 8,
+    "name": "Hair Haven Salon",
+    "category": "hair",
+    "location": "Lavington",
+    "price": "$$",
+    "desc": "Braids, weaves & blowouts under 2k KSh.",
+    "image": "https://images.unsplash.com/photo-1624431811334-9eefe0d678a8?w=400&fit=crop",
+    "whatsapp": "+254778901234"
+  },
+  {
+    "id": 9,
+    "name": "Wax Wonderland",
+    "category": "waxing",
+    "location": "Kileleshwa",
+    "price": "$",
+    "desc": "Full body waxing & spa treatments for smooth skin.",
+    "image": "https://images.unsplash.com/photo-1608649428138-47d9f989c735?w=400&fit=crop",
+    "whatsapp": "+254789012345"
+  },
+  {
+    "id": 10,
+    "name": "Glow Spa",
+    "category": "spas",
+    "location": "Village Market",
+    "price": "$$$",
+    "desc": "Relaxing massages & facials for girlies.",
+    "image": "https://images.unsplash.com/photo-1571868663999-d18dca2be1b8?w=400&fit=crop",
+    "whatsapp": "+254790123456"
+  },
+  {
+    "id": 11,
+    "name": "Skin Essence",
+    "category": "skincare",
+    "location": "Two Rivers",
+    "price": "$$",
+    "desc": "Affordable serums, masks & cleansers.",
+    "image": "https://images.unsplash.com/photo-1625772139215-28fe0b6e4ca3?w=400&fit=crop",
+    "whatsapp": "+254701234567"
+  },
+  {
+    "id": 12,
+    "name": "Perfume Paradise",
+    "category": "perfume",
+    "location": "TRM Mall",
+    "price": "$",
+    "desc": "Designer dupes & body mists under 1500 KSh.",
+    "image": "https://images.unsplash.com/photo-1578662996441-02e4d48a3141?w=400&fit=crop",
+    "whatsapp": "+254712345679"
+  },
+  {
+    "id": 13,
+    "name": "Lash & Brow Bar",
+    "category": "nails",
+    "location": "Madaraka",
+    "price": "$",
+    "desc": "Quick lash lifts & brow tinting.",
+    "image": "https://images.unsplash.com/photo-1607853202277-d3fded21cb9a?w=400&fit=crop",
+    "whatsapp": "+254723456790"
+  },
+  {
+    "id": 14,
+    "name": "Silk Hair Studio",
+    "category": "hair",
+    "location": "Buruburu",
+    "price": "$",
+    "desc": "Silk press & natural hair care.",
+    "image": "https://images.unsplash.com/photo-1548793930-87c827c889eb?w=400&fit=crop",
+    "whatsapp": "+254734567891"
+  },
+  {
+    "id": 15,
+    "name": "Smooth Wax Lounge",
+    "category": "waxing",
+    "location": "Embakasi",
+    "price": "$",
+    "desc": "Painless Brazilian waxes.",
+    "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&fit=crop",
+    "whatsapp": "+254745678902"
+  },
+  {
+    "id": 16,
+    "name": "Zen Spa Retreat",
+    "category": "spas",
+    "location": "Karen",
+    "price": "$$",
+    "desc": "Affordable day spa packages.",
+    "image": "https://images.unsplash.com/photo-1519345182560-3f2917c472ef?w=400&fit=crop",
+    "whatsapp": "+254756789013"
+  },
+  {
+    "id": 17,
+    "name": "Face Factory",
+    "category": "skincare",
+    "location": "Eastleigh",
+    "price": "$",
+    "desc": "Korean skincare dupes & routines.",
+    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400&fit=crop",
+    "whatsapp": "+254767890124"
+  },
+  {
+    "id": 18,
+    "name": "Scent Sensation",
+    "category": "perfume",
+    "location": "Ngara",
+    "price": "$",
+    "desc": "Long-lasting affordable perfumes.",
+    "image": "https://images.unsplash.com/photo-1612688591851-9c5f73edaaa8?w=400&fit=crop",
+    "whatsapp": "+254778901235"
+  },
+  {
+    "id": 19,
+    "name": "Chic Totes",
+    "category": "totebags",
+    "location": "Pipeline",
+    "price": "$",
+    "desc": "Printed totes for school.",
+    "image": "https://images.unsplash.com/photo-1581235720704-06d4566b7a9a?w=400&fit=crop",
+    "whatsapp": "+254789012346"
+  },
+  {
+    "id": 20,
+    "name": "Bliss Nails",
+    "category": "nails",
+    "location": "Donholm",
+    "price": "$$",
+    "desc": "Pedis & full sets.",
+    "image": "https://images.unsplash.com/photo-1610982228881-2a3761a89eed?w=400&fit=crop",
+    "whatsapp": "+254790123457"
+  },
+  {
+    "id": 21,
+    "name": "Hair Glow",
+    "category": "hair",
+    "location": "South C",
+    "price": "$$",
+    "desc": "Highlights & treatments.",
+    "image": "https://images.unsplash.com/photo-1544716278-e9a7d2e9b1c5?w=400&fit=crop",
+    "whatsapp": "+254701234568"
+  }
+]

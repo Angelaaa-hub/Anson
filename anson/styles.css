@@ -1,0 +1,225 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #F8C8DC 0%, #D4F4DD 50%, #E6E6FA 100%);
+  min-height: 100vh;
+  color: #333;
+}
+
+h1, h2, .listing-name {
+  font-family: 'Dancing Script', cursive;
+}
+
+header {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h1 {
+  background: linear-gradient(45deg, #F8C8DC, #D4F4DD);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+#search {
+  padding: 0.8rem 1.5rem;
+  border: 2px solid #E6E6FA;
+  border-radius: 50px;
+  width: 300px;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.8);
+  transition: all 0.3s;
+}
+
+#search:focus {
+  outline: none;
+  border-color: #F8C8DC;
+  box-shadow: 0 0 20px rgba(248, 200, 220, 0.3);
+}
+
+#categories {
+  display: flex;
+  gap: 1rem;
+}
+
+.category-btn {
+  padding: 0.5rem 1rem;
+  background: #FFF8E7;
+  border: 1px solid #D4F4DD;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.3s;
+}
+
+.category-btn:hover, .category-btn.active {
+  background: #F8C8DC;
+  transform: scale(1.05);
+}
+
+#hero {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: rgba(255, 255, 255, 0.7);
+  margin: 2rem;
+  border-radius: 30px;
+}
+
+.highlight {
+  color: #F8C8DC;
+}
+
+#feed {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+#favorites {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.listing-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+  display: flex;
+  flex-direction: row;
+  max-width: 800px;
+  height: 150px;
+}
+
+.listing-card:hover {
+  transform: translateX(10px);
+  box-shadow: 0 20px 40px rgba(248, 200, 220, 0.3);
+}
+
+.listing-image {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.fav-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+.listing-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.listing-info {
+  padding: 1rem 1.5rem;
+  flex: 1;
+}
+
+.listing-name {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.listing-location {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.listing-price {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #D4F4DD;
+}
+
+.listing-desc {
+  margin: 1rem 0;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.whatsapp-btn {
+  background: #25D366;
+  color: white;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 25px;
+  width: 100%;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.whatsapp-btn:hover {
+  background: #128C7E;
+  transform: scale(1.02);
+}
+
+.fav-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #F8C8DC;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  font-size: 1.2rem;
+}
+
+#favorites {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 2rem;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  #search {
+    width: 100%;
+  }
+  #feed {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+  }
+}
